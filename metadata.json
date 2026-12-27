@@ -1,0 +1,6 @@
+{
+  "name": "هدية لك",
+  "description": "افتح هديتك واستمع إلى دعاء خاص لك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
